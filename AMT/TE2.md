@@ -986,6 +986,8 @@ components:
 - Helidon le génère depuis les ressources et les DTO, et le sert sur `/openapi`.
 - Renommer ou retirer un champ casse les clients. En ajouter un ne casse que ceux qui refusent un champ inconnu.
 
+Note du prof  : c'est de la merde, a eviter, pas interoperable
+
 ### Protobuf et gRPC
 
 #### Protobuf
